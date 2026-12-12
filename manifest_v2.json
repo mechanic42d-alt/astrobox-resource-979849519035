@@ -3,7 +3,7 @@
     "id": "979849519035",
     "restype": "watchface",
     "name": "腕上生花 pro",
-    "description": "把你画下的每一笔，变成表盘上循环播放的小作品。\n\n**使用前请读：仅供娱乐和简单涂鸦。受手环性能限制，笔画过多、线条过密或长时间连续绘画，可能出现卡顿、保存变慢。建议分段绘画，松手等待处理完成。**\n\n## 3.2.2 更新\n优化画笔处理、画具调节与笔迹回放，减少不必要的重复处理，改善绘画和回放时的流畅度。\n\n## 录制自己的画作\n双击时间进入画板，选择重新绘画，点底部红色按钮开始录制。记录的是实际笔迹、颜色和落笔顺序。点红色方块暂停录制，在弹窗里选择保存或取消。\n\n## 自动回放\n保存后返回时间页，画笔按原来的颜色与笔顺循环重画。四种样式分别内置小花、蝴蝶、像素爱心和圣诞树，默认画作也会按笔顺循环重画。也可以录制自己的图案与手写文字。再次进入画板，可以查看上次画作、重新绘画或退出。\n\n## 颜色与画具\n轻点上方圆钮打开画具，可以选颜色、调整线宽、打开更多色盘，使用橡皮擦或清空画布。打开工具时，录制计时自动暂停，收起工具后继续。录制有容量上限，出现录制已满提示时，请暂停并保存已有内容。\n\n## 四种读时样式\n提供手写、简约、像素和斜体四种样式。长按表盘进入系统表盘设置切换样式，息屏沿用所选字体。亮屏与息屏都显示小时和分钟。\n\n## 日期设置\n录制前，在画板中长按顶部画具圆钮，设置日期显示，再确认返回。\n\n## 保存与退出\n画完后先暂停并保存。画板中打开画具，点退出图标并确认，返回时间页；上次画作页面也提供退出入口。需要更换系统表盘时，先退出画板，再在时间页使用系统长按操作。",
+    "description": "把你画下的每一笔，变成表盘上循环播放的小作品。\n\n**使用前请读：仅供娱乐和简单涂鸦。受手环性能限制，笔画过多、线条过密或长时间连续绘画，可能出现卡顿、保存变慢。建议分段绘画，松手等待处理完成。**\n\n\n## 录制自己的画作\n双击时间进入画板，选择重新绘画，点底部红色按钮开始录制。记录的是实际笔迹、颜色和落笔顺序。点红色方块暂停录制，在弹窗里选择保存或取消。\n\n## 自动回放\n保存后返回时间页，画笔按原来的颜色与笔顺循环重画。四种样式分别内置小花、蝴蝶、像素爱心和圣诞树，默认画作也会按笔顺循环重画。也可以录制自己的图案与手写文字。再次进入画板，可以查看上次画作、重新绘画或退出。\n\n## 颜色与画具\n轻点上方圆钮打开画具，可以选颜色、调整线宽、打开更多色盘，使用橡皮擦或清空画布。打开工具时，录制计时自动暂停，收起工具后继续。录制有容量上限，出现录制已满提示时，请暂停并保存已有内容。\n\n## 四种读时样式\n提供手写、简约、像素和斜体四种样式。长按表盘进入系统表盘设置切换样式，息屏沿用所选字体。亮屏与息屏都显示小时和分钟。\n\n## 日期设置\n录制前，在画板中长按顶部画具圆钮，设置日期显示，再确认返回。\n\n## 保存与退出\n画完后先暂停并保存。画板中打开画具，点退出图标并确认，返回时间页；上次画作页面也提供退出入口。需要更换系统表盘时，先退出画板，再在时间页使用系统长按操作。",
     "preview": [
       "media/腕上生花-四款默认画作.png",
       "media/01-录制与保存.webp",
@@ -116,6 +116,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "Wrist in Bloom Pro",
+        "description": "Turn every stroke you draw into a little artwork that replays on your watch face.\n\n**Please read before use: this watch face is for entertainment and casual doodling. Band performance is limited. Too many strokes, dense lines or long drawing sessions may cause lag or slower saving. Draw in short sections and lift your finger to allow processing to finish.**\n\n## Record your own artwork\nDouble-tap the time to enter the canvas, choose to start a new drawing, then tap the red button at the bottom to begin recording. It records your actual strokes, colours and drawing order. Tap the red square to pause, then choose Save or Cancel in the dialog.\n\n## Automatic replay\nAfter saving, return to the time screen to watch the pen redraw your artwork in its original colours and stroke order, on a loop. The four styles include a flower, a butterfly, a pixel heart and a Christmas tree. These default artworks also replay stroke by stroke. You can record your own pictures and handwritten words. Re-enter the canvas to view your previous artwork, start a new drawing or exit.\n\n## Colours and drawing tools\nTap the round button at the top to open the tools. Choose a colour, adjust line width, open the extended palette, use the eraser or clear the canvas. Opening the tools pauses the recording timer; closing them resumes it. Recording capacity is limited. If a recording-full message appears, pause and save your existing drawing.\n\n## Four time styles\nChoose from handwritten, simple, pixel and italic styles. Long-press the watch face to open the system watch face settings and switch styles. Always-on display uses the selected font. Both the active screen and always-on display show hours and minutes.\n\n## Date settings\nBefore recording, long-press the round tool button at the top of the canvas to configure the date display, then confirm to return.\n\n## Save and exit\nPause and save your artwork before leaving. Open the drawing tools, tap the exit icon and confirm to return to the time screen. The previous-artwork screen also has an exit option. To change your system watch face, first leave the canvas, then use the system long-press action on the time screen."
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
