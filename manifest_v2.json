@@ -26,10 +26,14 @@
   "links": [],
   "downloads": {
     "xmb10": {
-      "version": "4.0.0",
-      "file_name": "downloads/BloomPro-400-O66.bin",
-      "versionCode": 262144,
+      "version": "4.0.1",
+      "file_name": "downloads/BloomPro-401-O66.bin",
+      "versionCode": 262145,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "修正样式预览缺图和时间裁切，新增白色日期和数据。图标随数字居中，步数与心率同显时分栏对齐。熄屏仅显示时间和日期。"
+        },
         {
           "version": "3.2.5",
           "content": "前三款默认画作换成金色礼花、心愿和双响，第四款保留圣诞树。优化画具选色的触摸响应和笔迹回放。"
@@ -45,10 +49,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "4.0.0",
-      "file_name": "downloads/BloomPro-400-O66.bin",
-      "versionCode": 262144,
+      "version": "4.0.1",
+      "file_name": "downloads/BloomPro-401-O66.bin",
+      "versionCode": 262145,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "修正样式预览缺图和时间裁切，新增白色日期和数据。图标随数字居中，步数与心率同显时分栏对齐。熄屏仅显示时间和日期。"
+        },
         {
           "version": "3.2.5",
           "content": "前三款默认画作换成金色礼花、心愿和双响，第四款保留圣诞树。优化画具选色的触摸响应和笔迹回放。"
@@ -64,10 +72,14 @@
       ]
     },
     "xmb11": {
-      "version": "4.0.0",
-      "file_name": "downloads/BloomPro-400-Q66.bin",
-      "versionCode": 262144,
+      "version": "4.0.1",
+      "file_name": "downloads/BloomPro-401-Q66.bin",
+      "versionCode": 262145,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "修正样式预览缺图和时间裁切，新增白色日期和数据。图标随数字居中，步数与心率同显时分栏对齐。优化亮屏与熄屏的选项同步。"
+        },
         {
           "version": "3.2.5",
           "content": "前三款默认画作换成金色礼花、心愿和双响，第四款保留圣诞树。优化画具选色的触摸响应和笔迹回放。"
@@ -83,10 +95,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "4.0.0",
-      "file_name": "downloads/BloomPro-400-Q66.bin",
-      "versionCode": 262144,
+      "version": "4.0.1",
+      "file_name": "downloads/BloomPro-401-Q66.bin",
+      "versionCode": 262145,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "修正样式预览缺图和时间裁切，新增白色日期和数据。图标随数字居中，步数与心率同显时分栏对齐。优化亮屏与熄屏的选项同步。"
+        },
         {
           "version": "3.2.5",
           "content": "前三款默认画作换成金色礼花、心愿和双响，第四款保留圣诞树。优化画具选色的触摸响应和笔迹回放。"
@@ -102,10 +118,14 @@
       ]
     },
     "xmb9p": {
-      "version": "4.0.0",
-      "file_name": "downloads/BloomPro-400-N67.bin",
-      "versionCode": 262144,
+      "version": "4.0.1",
+      "file_name": "downloads/BloomPro-401-N67.bin",
+      "versionCode": 262145,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "修正样式预览缺图和时间裁切，新增白色日期和数据。图标随数字居中，步数与心率同显时分栏对齐。熄屏仅显示时间和日期。"
+        },
         {
           "version": "3.2.5",
           "content": "前三款默认画作换成金色礼花、心愿和双响，第四款保留圣诞树。优化画具选色的触摸响应和笔迹回放。"
@@ -121,10 +141,14 @@
       ]
     },
     "xmb10p": {
-      "version": "4.0.0",
-      "file_name": "downloads/BloomPro-400-P67.bin",
-      "versionCode": 262144,
+      "version": "4.0.1",
+      "file_name": "downloads/BloomPro-401-P67.bin",
+      "versionCode": 262145,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "修正样式预览缺图和时间裁切，新增白色日期和数据。图标随数字居中，步数与心率同显时分栏对齐。优化亮屏与熄屏的选项同步。"
+        },
         {
           "version": "3.2.5",
           "content": "前三款默认画作换成金色礼花、心愿和双响，第四款保留圣诞树。优化画具选色的触摸响应和笔迹回放。"
@@ -140,10 +164,14 @@
       ]
     },
     "xmb9": {
-      "version": "4.0.0",
-      "file_name": "downloads/BloomPro-400-N66.bin",
-      "versionCode": 262144,
+      "version": "4.0.1",
+      "file_name": "downloads/BloomPro-401-N66.bin",
+      "versionCode": 262145,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "修正样式预览缺图和时间裁切，新增白色日期和数据。图标随数字居中，步数与心率同显时分栏对齐。熄屏仅显示时间和日期。"
+        },
         {
           "version": "3.2.5",
           "content": "前三款默认画作换成金色礼花、心愿和双响，第四款保留圣诞树。优化画具选色的触摸响应和笔迹回放。"
@@ -151,10 +179,14 @@
       ]
     },
     "xmrw6": {
-      "version": "4.0.0",
-      "file_name": "downloads/BloomPro-400-P65.bin",
-      "versionCode": 262144,
+      "version": "4.0.1",
+      "file_name": "downloads/BloomPro-401-P65.bin",
+      "versionCode": 262145,
       "updatelogs": [
+        {
+          "version": "4.0.1",
+          "content": "修正样式预览缺图和时间裁切，新增白色日期和数据。图标随数字居中，步数与心率同显时分栏对齐。优化亮屏与熄屏的选项同步。"
+        },
         {
           "version": "3.2.5",
           "content": "前三款默认画作换成金色礼花、心愿和双响，第四款保留圣诞树。优化画具选色的触摸响应和笔迹回放。"
